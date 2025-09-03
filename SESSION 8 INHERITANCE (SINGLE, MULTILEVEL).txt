@@ -1,0 +1,57 @@
+=> SESSION 8: INHERITANCE (SINGLE, MULTILEVEL)
+
+Single A --> B Parent Child
+Multilevel A --> B --> C 
+Multiple AB --> C
+Hirarichal A --> B then A --> C
+Hibred A --> B C D --> B,C
+----------------------------------------------
+
+=> Inheritance = Reusing code of base class
+
+=>Single:
+class A
+{
+   public: void showA() { cout<<"A"; }
+};
+
+class B : public A
+{
+   public: void showB() { cout<<"B"; }
+};
+
+=>Multilevel:
+class A 
+{ 
+public: 
+void A1() 
+{ 
+cout<<"A1"; 
+} 
+};
+class B : public A 
+{
+ public: 
+ void B1()
+ {
+ cout<<"B1";
+ }
+};
+class C :public B 
+ {
+ public:
+ void C1() 
+ { 
+ cout<<"C1"; 
+ } 
+};
+
+void main()
+{
+   clrscr();
+   C obj;
+   obj.A1();
+   obj.B1();
+   obj.C1();
+   getch();
+}

@@ -1,0 +1,48 @@
+ SESSION 7: THIS, STATIC KEYWORD
+----------------------------------
+
+=> this: Pointer that holds current object’s address.
+=> static: Shared by all objects (class-level).
+
+Example (this keyword):
+class Test
+{
+   private:
+     int a;
+   public:
+     void set(int a)
+     {
+        this->a = a;
+     }
+     void show() 
+	 { 
+	 cout<<"a = "<<a; 
+	 }
+};
+
+Example (static variable):
+class Count
+{
+   static int c;
+   public:
+     void inc() 
+	 {
+	 c++; 
+	 }
+     void show() 
+	 { 
+	 cout<<"Count = "<<c<<endl; 
+	 }
+};
+
+int Count::c = 0;  // Static init
+
+void main()
+{
+   clrscr();
+   Count a,b;
+   a.inc();
+   b.inc();
+   b.show();  // Output: 2
+   getch();
+}

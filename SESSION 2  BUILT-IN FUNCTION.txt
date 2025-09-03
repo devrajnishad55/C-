@@ -1,0 +1,36 @@
+ SESSION 2: BUILT-IN FUNCTION
+------------------------------
+=> Pre-defined in header files
+=> Examples: strlen(), pow(), sqrt(), strcpy()
+
+=>Header Files:
+- <string.h> → for string functions
+- <math.h> → for math functions
+
+=>Example (String Length):
+#include<iostream.h>
+#include<conio.h>
+#include<string.h>
+
+void main()
+{
+   clrscr();
+   char name[20];
+   cout<<"Enter Name: ";
+   cin>>name;
+
+   cout<<"Length = "<<strlen(name);
+   getch();
+}
+
+Example (Power):
+#include<iostream.h>
+#include<conio.h>
+#include<math.h>
+
+void main()
+{
+   clrscr();
+   cout<<"2^3 = "<<pow(2,3);
+   getch();
+}

@@ -1,0 +1,158 @@
+//Simple Program to Try
+
+#include<iostream>
+#include<conio.h>
+class Whatsapp{
+    char Name[20]; // Inside the class is Global variabe
+    char Surname[20];
+    char Phone[20];
+    public: //Access-modifire
+    void View(){ // Member Function
+        std::cout<<"Enter Name:- "; //Take a User Input cout<<
+        std::cin>>Name;
+        std::cout<<"Enter Surname:- ";
+        std::cin>>Surname;
+        std::cout<<"Enter Phone Number:- ";
+        std::cin>>Phone;
+        std::cout<<"Welcome "<<Name<<""<<" "<<Surname<<" "<<Phone<<std::endl;
+    }
+};
+int main(){
+    Whatsapp obj; // Class object has been Created
+    obj.View(); // Call to Member-Function
+}
+
+
+2) Addition of Two Number
+
+#include<iostream>
+#include<conio.h>
+class Whatsapp{
+    int a,b,c;
+    public: //Access-modifire
+    void View(){ // Member Function
+        std::cout<<"Enter Two Number:- ";
+        std::cin>>a;
+        std::cout<<"Enter Second Number:- ";
+        std::cin>>b;
+        c=a+b;
+        std::cout<<"Addition Of Two Number Value is:- "<<c;
+    }
+};
+int main(){
+    Whatsapp obj; // Class object has been Created
+    obj.View(); // Call to Member-Function
+}
+
+
+3) Multiplication of two Numbers
+
+#include<iostream>
+#include<conio.h>
+class Whatsapp{
+    int a,b,c;
+    public: //Access-modifire
+    void View(){ // Member Function
+        std::cout<<"Enter Two Number:- ";
+        std::cin>>a;
+        std::cout<<"Enter Second Number:- ";
+        std::cin>>b;
+        c=a*b;
+        std::cout<<"Addition Of Two Number Value is:- "<<c;
+    }
+};
+int main(){
+    Whatsapp obj; // Class object has been Created
+    obj.View(); // Call to Member-Function
+}  
+
+
+
+
+
+#include <iostream>
+class Laqshya{
+    char Name[20];
+    public:
+    friend void Abhi(Laqshya t);
+    friend void Devraj(Laqshya t);
+};
+void Abhi(Laqshya t){
+    std::cout << "Enter Your Name:- ";
+    std::cin >> t.Name;
+}
+void Devraj(Laqshya t){
+    std::cout << "Welcome" << t.Name;
+}
+int main()
+{
+    Laqshya a;
+    Abhi(a);
+    Devraj(a);
+   
+}
+
+--Built function
+
+// Internal Function
+
+#include <iostream>
+class A{
+        int a,b,c;
+        public:
+        void adds(){
+            std::cout << "Enter Two Numbers";
+            std::cin>>a>>b;
+            c=a+b;
+            std::cout<<"Add is "<<c;
+        }
+    };
+int main()
+{
+    A obj;
+    obj.adds();
+    return 0;
+}
+
+// External Function
+
+#include <iostream>
+class A{
+        int a,b,c;
+        public:
+        void adds();
+};
+        void A::adds(){
+            std::cout << "Enter Two Numbers";
+            std::cin>>a>>b;
+            c=a+b;
+            std::cout<<"Add is "<<c;
+        }
+int main()
+{
+    A obj;
+    obj.adds();
+    return 0;
+}
+
+
+// Inline Function
+
+#include <iostream>
+class A{
+        int a,b,c;
+        public:
+        void adds();
+};
+        inline void A::adds(){
+            std::cout << "Enter Two Numbers";
+            std::cin>>a>>b;
+            c=a+b;
+            std::cout<<"Add is "<<c;
+        }
+int main()
+{
+    A obj;
+    obj.adds();
+    return 0;
+}

@@ -1,0 +1,30 @@
+ SESSION 13: TEMPLATES
+-------------------------
+
+=> Generic programming
+=> Template class/function works for any data type
+
+=>Function Template:
+template<class T>
+T add(T a, T b)
+{
+   return a + b;
+}
+
+void main()
+{
+   clrscr();
+   cout<<add<int>(10,20);
+   cout<<add<float>(2.5,3.5);
+   getch();
+}
+
+=>Class Template:
+template<class T>
+class Demo
+{
+   T data;
+   public:
+     Demo(T d) { data = d; }
+     void show() { cout<<data; }
+};

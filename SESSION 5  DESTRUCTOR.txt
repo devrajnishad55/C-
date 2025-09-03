@@ -1,0 +1,31 @@
+ SESSION 5: DESTRUCTOR
+-------------------------
+=> Opposite of Constructor
+=> Called automatically when object is destroyed
+=> Syntax: ~ClassName()
+
+Example:
+#include<iostream.h>
+#include<conio.h>
+
+class Life
+{
+   public:
+     Life()
+     {
+        cout<<"Object Created"<<endl;
+     }
+     ~Life()
+     {
+        cout<<"Object Destroyed"<<endl;
+     }
+};
+
+void main()
+{
+   clrscr();
+   Life l1;
+   cout<<"Inside main block"<<endl;
+   getch();
+   // After getch, destructor will call
+}

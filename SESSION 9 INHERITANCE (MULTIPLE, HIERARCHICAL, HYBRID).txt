@@ -1,0 +1,20 @@
+ SESSION 9: INHERITANCE (MULTIPLE, HIERARCHICAL, HYBRID)
+-----------------------------------------------------------
+
+=>Multiple:
+class A { };
+class B { };
+class C : public A, public B { };
+
+=>Hierarchical:
+class A { };
+class B : public A { };
+class C : public A { };
+
+=>Hybrid:
+class A { };
+class B : public A { };
+class C { };
+class D : public B, public C { };
+
+=> Used to show real-world complex relationship

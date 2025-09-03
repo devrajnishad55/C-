@@ -1,0 +1,28 @@
+=> SESSION 14: FILE HANDLING
+-----------------------------
+
+=> Used to store data in files
+
+=>Header: <fstream.h>
+
+=>Example (Write):
+#include<fstream.h>
+#include<conio.h>
+
+void main()
+{
+   clrscr();
+   ofstream fout("test.txt");
+   fout<<"Hello File!";
+   fout.close();
+   getch();
+}
+
+=>Example (Read):
+ifstream fin("test.txt");
+char ch;
+while(fin)
+{
+   fin.get(ch);
+   cout<<ch;
+}

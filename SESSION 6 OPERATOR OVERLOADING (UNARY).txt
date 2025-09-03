@@ -1,0 +1,39 @@
+ SESSION 6: OPERATOR OVERLOADING (UNARY)
+------------------------------------------
+=> Operator Overloading = Redefining operator for user-defined types.
+=> Unary Operators: ++, --, -
+
+Syntax:
+return_type operator op();
+
+Example:
+#include<iostream.h>
+#include<conio.h>
+
+class Demo
+{
+   private:
+     int x;
+   public:
+     Demo() 
+	 {
+	 x = 10; 
+	 }
+     void operator++()  // Overloading ++
+     {
+        x = x + 1;
+     }
+     void show() 
+	 { 
+	 cout<<"x = "<<x; 
+	 }
+};
+
+void main()
+{
+   clrscr();
+   Demo d;
+   ++d;     // Calls overloaded function
+   d.show();
+   getch();
+}

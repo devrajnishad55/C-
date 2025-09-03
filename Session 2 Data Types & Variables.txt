@@ -1,0 +1,82 @@
+==========================
+Session 2 Data Types & Variables
+ 
+- Data Types & Variables 
+==========================
+
+- What is a Variable?
+--------------------------
+- A variable is like a **box** to store values.
+- You can change the value anytime.
+- Example:
+     int age = 20;
+     → 'age' is a variable, 20 is its value.
+
+- Rules for Variable Names:
+--------------------------
+
+- Must start with a letter (A-Z or a-z)
+- No spaces allowed
+- Don't use C keywords (like int, return)
+- Use small letters (recommended)
+
+-Valid Examples:
+    name, age, total_marks, sum1
+
+-Invalid Examples:
+    1age, total marks, int, a+b
+
+ What is a Data Type?
+--------------------------
+- Data type tells what kind of data a variable can store.
+
+ Common Data Types in C:
+--------------------------
+| Data Type | Meaning             | Example Value   |
+|-----------|-------------------- | ---------------- |
+| int       | Integer             |  10, 25, -5     |
+| float     | Decimal number      |  5.5, 3.14      |
+| char      | Single character    | 'A', 'B'       |
+| double    | Big decimal number  |  10.3456        |
+
+ Example Program:
+--------------------------
+#include <stdio.h>
+#include <conio.h>
+
+void main()
+{
+   int age = 18;
+   float marks = 75.5;
+   char grade = 'A';
+
+   clrscr();
+   printf("Age = %d", age);
+   printf("\nMarks = %.2f", marks);
+   printf("\nGrade = %c", grade);
+   getch();
+}
+
+Output:
+--------------------------
+Age = 18  
+Marks = 75.50  
+Grade = A
+
+Format Specifiers (Very Important!)
+--------------------------
+| Format | Used For          |
+|--------|----------------   |
+| %d     | int               |
+| %f     | float             |
+| %c     | char              |
+| %.2f   | float with 2 digits |
+
+==========================
+ Homework / Practice:
+1) Declare int, float, and char variables
+2) Try displaying your name, age, and marks
+3) Practice changing values and rerun
+==========================
+
+ Next Session: Operators in C

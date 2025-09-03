@@ -1,0 +1,42 @@
+SESSION 4: CONSTRUCTOR
+--------------------------
+=> Special function
+=> Automatically called when object is created
+=> Same name as class, no return type
+
+Types:
+- Default Constructor
+- Parameterized Constructor
+
+Example (Default):
+#include<iostream.h>
+#include<conio.h>
+
+class Demo
+{
+   public:
+     Demo()
+     {
+        cout<<"Constructor Called"<<endl;
+     }
+};
+
+void main()
+{
+   clrscr();
+   Demo d1;  // Constructor will call
+   getch();
+}
+
+Example (Parameterized):
+class Value
+{
+   private:
+     int x;
+   public:
+     Value(int a)
+     {
+        x = a;
+        cout<<"x = "<<x;
+     }
+};

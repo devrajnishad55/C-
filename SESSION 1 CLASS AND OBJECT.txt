@@ -1,0 +1,42 @@
+SESSION 1: CLASS AND OBJECT
+------------------------------
+=>Class: Blueprint of real-world object
+=>Object: Instance of class
+
+Syntax:
+class ClassName
+{
+   private:
+      // data members
+   public:
+      // member functions
+};
+
+Example:
+#include<iostream.h>
+#include<conio.h>
+
+class Car
+{
+   private:
+     int speed;
+   public:
+     void setData()
+     {
+        cout<<"Enter speed: ";
+        cin>>speed;
+     }
+     void showData()
+     {
+        cout<<"Speed is: "<<speed;
+     }
+};
+
+void main()
+{
+   clrscr();
+   Car c1;
+   c1.setData();
+   c1.showData();
+   getch();
+}

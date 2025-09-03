@@ -1,0 +1,36 @@
+ SESSION 3: FRIEND FUNCTION
+----------------------------
+=>Not member of class but accesses private data
+=> Declared using `friend` keyword
+
+=>Why?
+- To allow an external function to access private data
+
+=>Syntax:
+friend void functionName(className);
+
+=>Example:
+#include<iostream.h>
+#include<conio.h>
+
+class Box
+{
+   private:
+     int length;
+   public:
+     Box() { length = 20; }
+     friend void display(Box);
+};
+
+void display(Box b)
+{
+   cout<<"Length is: "<<b.length;
+}
+
+void main()
+{
+   clrscr();
+   Box b1;
+   display(b1);
+   getch();
+}

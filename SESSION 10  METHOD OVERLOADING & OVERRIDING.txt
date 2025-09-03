@@ -1,0 +1,31 @@
+ SESSION 10: METHOD OVERLOADING & OVERRIDING
+-----------------------------------------------
+
+=> Overloading = Same method name, different parameters
+=> Overriding = Redefining base class function in derived class
+
+=>Overloading:
+class Demo
+{
+   public:
+     void show() { cout<<"No Arg"; }
+     void show(int a) { cout<<"Int Arg"; }
+};
+
+=>Overriding:
+class A
+{
+   public: void display() { cout<<"Base"; }
+};
+class B : public A
+{
+   public: void display() { cout<<"Derived"; }
+};
+
+void main()
+{
+   clrscr();
+   B obj;
+   obj.display();  // Derived version
+   getch();
+}
